@@ -1,0 +1,19 @@
+Gilded Curation Room, 2027 calendar, May hero (The Brickyard)
+
+Title (as the Library of Congress gives it): Wagner Flagging Joe Dawson -- Indianapolis
+Creator: Bain News Service, publisher
+Date: [1912] (date as the record gives it; Joe Dawson won the 1912 500-mile race)
+Archive: Library of Congress, Prints & Photographs, George Grantham Bain Collection (glass negative)
+Record: https://www.loc.gov/item/2014691366/  (LC-DIG-ggbain-11279)
+Rights: item record opened 7 Dec 2026 reads "No known restrictions on publication."
+
+File: 5058 x 3640 px greyscale JPEG, 300 PPI. Prints 16.9 x 12.1 in at 300 PPI with no resampling.
+It does not hold 18 x 24 at 300 PPI; 16 x 12 or 11 x 14 are its honest sizes.
+
+Restoration, Dec 8, 2026 (plain tools, no AI):
+- Caption on the negative: a doubled letter L removed by moving existing letters; no letters redrawn.
+- Cropped to the image; chipped lower-left corner trimmed off (178 px bottom, 15 px left).
+- Top flake and lower-left chip filled; grey smear beside I and N cleared; dark fleck above the last G removed.
+- About 3,480 dust flecks removed from smooth areas; comb scratch marks at the left track edge removed; a soft light blob toned out.
+- Kept as honest age: a dark fleck in the sky that may be a bird, and a light spot between the flagman's legs.
+QC: checked at 100%.

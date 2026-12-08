@@ -1,0 +1,18 @@
+Gilded Curation Room 2027, March hero (First Bloom)
+
+Title: Roses
+Artist: Vincent van Gogh (1853-1890)
+Date: 1890
+Medium: oil on canvas (color)
+Collection: National Gallery of Art, Washington
+Record: https://www.nga.gov/collection/art-object-page.72328.html
+Rights: NGA Open Access, CC0 (public domain)
+
+File: GCR2027_03_Mar_van-Gogh_Roses_1890.jpg
+Pixels: 4086 x 3226 at 300 PPI (JPEG quality 91, full chroma; checked at 200%, no visible loss)
+Largest print at 300 PPI: 13.6 x 10.75 in, landscape (fits 11x14 landscape with a small trim)
+
+QC (100% walk of the whole canvas and its edges, plain tools, no AI, nothing enlarged):
+- Trimmed the frame-worn canvas edge: 21 px top, 8 px bottom, 6 px left, 4 px right
+- No scan dust or scan flaws found inside the painting
+- Kept as original: bare canvas showing between brushstrokes, worn paint spots and the canvas weave (honest age)

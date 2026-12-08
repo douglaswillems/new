@@ -1,0 +1,20 @@
+Gilded Curation Room, 2027 calendar, September hero (Union Made)
+
+Title (as the Library of Congress gives it): Steel worker in Pittsburgh steel mill. Pittsburgh, Pennsylvania
+Photographer: Arthur Rothstein, 1915-1985
+Date: July 1938
+Archive: Library of Congress, Prints & Photographs, Farm Security Administration/Office of War Information black-and-white negatives
+Record: https://www.loc.gov/pictures/item/2017776765/  (LC-USF34-026502-D, b&w film negative)
+Rights: FSA/OWI photographs were made by U.S. government employees; the Library lists no known restrictions on publication.
+
+File: 5310 x 7200 px greyscale JPEG, 300 PPI. Prints 17.7 x 24 in at 300 PPI with no resampling.
+In an 18 x 24 frame the rabbet covers the extra 0.15 in per side, so it fills the frame.
+
+Restoration, Dec 8, 2026 (plain tools, no AI):
+- Trimmed 61 px from the right edge to drop the black film-rebate band.
+- About 220 dust specks removed (dark and bright) from smooth background and skin, by an automatic sweep checked by eye.
+- Several hairs and fibres removed (lower shirt, background beams).
+- A long thin bright scratch across the dark background, upper right, removed.
+- Kept as honest: dirt and spots on the goggle lenses, pale wear marks on the hat brim, sweat beads on the face, sweat stains on the shirt, film grain.
+QC: whole frame reviewed at 40% plus 100% checks on every fix and on the face. No lettering in the image.
+Saved as JPEG quality 90; checked against the master at 200%, no visible difference.

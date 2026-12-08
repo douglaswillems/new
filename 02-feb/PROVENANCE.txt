@@ -1,0 +1,18 @@
+Gilded Curation Room 2027, February hero (Gilded Hearts)
+
+Title: Bouquet of Roses
+Artist: Henri Fantin-Latour (1836-1904)
+Date: 1879
+Medium: lithograph (black and white)
+Collection: National Gallery of Art, Washington
+Record: https://www.nga.gov/collection/art-object-page.222269.html
+Rights: NGA Open Access, CC0 (public domain)
+
+File: GCR2027_02_Feb_Fantin-Latour_Bouquet-of-Roses_1879.jpg
+Pixels: 3366 x 4096 at 300 PPI (JPEG quality 90, full chroma; visually lossless)
+Largest print at 300 PPI: 11.2 x 13.6 in (fits 11x14)
+
+QC (100% walk of image and margins, plain tools, no AI, nothing enlarged):
+- Removed about 2,600 dark specks and 52 small foxing spots from the paper margins
+- Removed 16 specks around the pencil dedication by hand, one at a time
+- Kept as original: the artist's pencil dedication "A Monsieur West / H. Fantin" at lower right, the printed "Fantin 79" in the plate, the stippled ink edge of the image, faint paper crease and light toning (honest age)
