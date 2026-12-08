@@ -23,7 +23,7 @@ Arthur Rothstein (1915–1985), *Steel worker in Pittsburgh steel mill. Pittsbur
 
 | Month | Pick | Holder's title | Record | Rights | Target print |
 |---|---|---|---|---|---|
-| Apr · The Grand Old Lady | **Gap.** Also checked: Ball State and Indiana Landmarks courthouse photos (both under copyright) and the National Register file (no photos listed). No black and white courthouse photo found that's free to use. Near miss: Spooner & Wells, June 1909, Lake County courthouse at the Crown Point races (Detroit Public Library, na011762). The library keeps it under copyright, and the original print is only 4.5 x 6.25 in. | — | — | Not cleared | — |
+| Apr · The Grand Old Lady | Picture postcard of the old Lake County Courthouse, published 1905-1914, postmarked 1914. Black and white printed view with a red caption (from your harvest ledger, CPH-002). | Court House Crown Point, Ind. | VCU Libraries, Stubbins U.S. Postcard Collection M 384, scholarscompass.vcu.edu/stu/1133 (back: stu/1134) | VCU: public domain (NoC-US), acknowledge VCU Libraries | Card is 9 x 14 cm; about 7 x 11 in at 300 PPI **[confirm pixels]** |
 | Jun · All Aboard | Jack Delano, 1943, Indiana Harbor Belt locomotive | copy from the record **[confirm]** | LOC 2017842276 | FSA/OWI, no known restrictions **[confirm]** | 18x24 if the TIFF is about 5400 x 7200 px |
 | Jul · Stars & Stripes | Gordon Parks, *Washington, D.C. Government charwoman* (Ella Watson), Aug 1942 | Washington, D.C. Government charwoman | LOC 2017765074, LC-DIG-fsa-8b14845 | Public domain, free to use (checked Dec 8) | 18x24 if the TIFF holds it |
 | Aug · Flatland | Arthur Rothstein, dust storm, Cimarron County, Oklahoma, 1936 | Farmer and sons walking in the face of a dust storm. Cimarron County, Oklahoma **[confirm]** | LOC 2017760335 / NARA 196414 | FSA, no known restrictions **[confirm]** | 18x24 if the TIFF holds it |
@@ -38,6 +38,9 @@ Gordon Parks (1912–2006), *Washington, D.C. Government charwoman*, August 1942
 
 **August · Flatland**
 Arthur Rothstein (1915–1985), Cimarron County, Oklahoma, 1936. A farmer and his sons walk into a dust storm on the southern Plains. Farm Security Administration. Library of Congress. No known restrictions.
+
+**April · The Grand Old Lady**
+*Court House Crown Point, Ind.*, picture postcard, published 1905–1914 (postmarked 1914). The old Lake County Courthouse, built 1878. Publisher **[confirm from card back]**. Virginia Commonwealth University Libraries, James F. Stubbins U.S. Postcard Collection. Public domain.
 
 **June, October, December:** copy the title and date exactly from the record when the master is downloaded. Don't write a label before then.
 
