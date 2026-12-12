@@ -7,7 +7,7 @@ Pick up the Gilded Curation Room 2027 hero posters from my repo douglaswillems/n
 ```
 
 One hero per month for the 2027 Gilded Curation Room shows (Crown Antique Mall).
-Rule (Douglas, Dec 7, 2026): every month is an iconic black and white archive photo, except Jan (nursery) and Feb and Mar (public-domain art). 300 PPI minimum, no visible loss, full-size QC of the whole picture and margins.
+Rule (Willems Godoy, Dec 7, 2026): every month is an iconic black and white archive photo, except Jan (nursery) and Feb and Mar (public-domain art). 300 PPI minimum, no visible loss, full-size QC of the whole picture and margins.
 
 | Month | Show | Hero | Status | Max print at 300 PPI |
 |---|---|---|---|---|
