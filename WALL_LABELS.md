@@ -1,4 +1,4 @@
-# Gilded Speakeasy 2027 hero wall labels and open-month briefs
+# Hub City Speakeasy 2027 hero wall labels and open-month briefs
 
 Labels use the holder's own title. Where a fact still needs checking against the record, it's marked **[confirm]**. Confirm every one before printing.
 
